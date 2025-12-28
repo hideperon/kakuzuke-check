@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/kakuzuke-check/static/css/main.d548b1b1.css",
+    "main.js": "/kakuzuke-check/static/js/main.acd134c2.js",
+    "static/js/453.5c90f4ed.chunk.js": "/kakuzuke-check/static/js/453.5c90f4ed.chunk.js",
+    "index.html": "/kakuzuke-check/index.html",
+    "main.d548b1b1.css.map": "/kakuzuke-check/static/css/main.d548b1b1.css.map",
+    "main.acd134c2.js.map": "/kakuzuke-check/static/js/main.acd134c2.js.map",
+    "453.5c90f4ed.chunk.js.map": "/kakuzuke-check/static/js/453.5c90f4ed.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d548b1b1.css",
+    "static/js/main.acd134c2.js"
+  ]
+}
